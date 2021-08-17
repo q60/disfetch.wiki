@@ -1,0 +1,150 @@
+disfetch wiki
+=============
+
+Welcome to the **disfetch wiki**! As for now, here you can look at all available OS logos in disfetch.
+
+Logos
+-----
+
+- Alpine Linux
+
+|alpine|
+
+- Android
+
+|android|
+
+- Astra Linux
+
+|astra|
+
+- ArchBang Linux
+
+|arch|
+
+- ArchLabs Linux
+
+|arch|
+
+- Arch Linux
+
+|arch|
+
+- Arco Linux
+
+|arch|
+
+- Artix Linux
+
+|artix|
+
+- CentOS
+
+|centos|
+
+- Debian
+
+|debian|
+
+- Elementary OS
+
+|elementary|
+
+- EndeavourOS
+
+|endeavour|
+
+- Fedora
+
+|fedora|
+
+- Garuda Linux
+
+|garuda|
+
+- Haiku OS
+
+|haiku|
+
+- Linux Mint
+
+|mint|
+
+- Manjaro
+
+|manjaro|
+
+- MSYS2
+
+|msys2|
+
+- MX Linux
+
+|mx|
+
+- NixOS
+
+|nixos|
+
+- openSUSE
+
+|suse|
+
+- postmarketOS
+
+|pmos|
+
+- Qubes OS
+
+|qubes|
+
+- Raspbian
+
+|raspbian|
+
+- Red Hat Enterprise Linux
+
+|redhat|
+
+- Slackware Linux
+
+|slack|
+
+- Ubuntu
+
+|ubuntu|
+
+- Void Linux
+
+|void|
+
+- Zorin OS
+
+|zorin|
+
+.. |alpine| image:: https://i.imgur.com/AvpjXlp.png
+.. |android| image:: https://i.imgur.com/CStYYS3.png
+.. |astra| image:: https://i.imgur.com/3XQmV0r.png
+.. |arch| image:: https://i.imgur.com/hYpEZJ3.png
+.. |artix| image:: https://i.imgur.com/r8O0iC6.png
+.. |centos| image:: https://i.imgur.com/9BX4DFH.png
+.. |debian| image:: https://i.imgur.com/JiLvHxG.png
+.. |elementary| image:: https://i.imgur.com/7eIFHiq.png
+.. |endeavour| image:: https://i.imgur.com/etN6N7l.png
+.. |fedora| image:: https://i.imgur.com/rmkEjov.png
+.. |garuda| image:: https://i.imgur.com/2K9EYRf.png
+.. |haiku| image:: https://i.imgur.com/p7lvAaz.png
+.. |mint| image:: https://i.imgur.com/1AM5qX1.png
+.. |manjaro| image:: https://i.imgur.com/O2tecFX.png
+.. |msys2| image:: https://i.imgur.com/BM1CH3a.png
+.. |mx| image:: https://i.imgur.com/vfzvCaO.png
+.. |nixos| image:: https://i.imgur.com/rPZWwdU.png
+.. |suse| image:: https://i.imgur.com/NRjZuou.png
+.. |pmos| image:: https://i.imgur.com/VZXqivi.png
+.. |qubes| image:: https://i.imgur.com/fC8MsNL.png
+.. |raspbian| image:: https://i.imgur.com/tte1QXG.png
+.. |redhat| image:: https://i.imgur.com/RVdoelj.png
+.. |slack| image:: https://i.imgur.com/AHrG4FG.png
+.. |ubuntu| image:: https://i.imgur.com/ONShaqS.png
+.. |void| image:: https://i.imgur.com/FU1eSNb.png
+.. |zorin| image:: https://i.imgur.com/E2aEvG7.png
