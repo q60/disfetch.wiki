@@ -122,6 +122,10 @@ Logos
 
 |zorin|
 
+- Generic placeholder logo
+
+|generic|
+
 .. |alpine| image:: https://i.imgur.com/AvpjXlp.png
 .. |android| image:: https://i.imgur.com/CStYYS3.png
 .. |astra| image:: https://i.imgur.com/3XQmV0r.png
@@ -148,3 +152,4 @@ Logos
 .. |ubuntu| image:: https://i.imgur.com/ONShaqS.png
 .. |void| image:: https://i.imgur.com/FU1eSNb.png
 .. |zorin| image:: https://i.imgur.com/E2aEvG7.png
+.. |generic| image:: https://i.imgur.com/yH10yJw.png
