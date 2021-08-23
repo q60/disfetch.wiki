@@ -34,6 +34,10 @@ Logos
 
 |artix|
 
+- Bedrock Linux
+
+|bedrock|
+
 - CentOS
 
 |centos|
@@ -57,6 +61,10 @@ Logos
 - Garuda Linux
 
 |garuda|
+
+- Gentoo Linux
+
+|gentoo|
 
 - Haiku OS
 
@@ -133,12 +141,14 @@ Logos
 .. |archbang| image:: https://i.imgur.com/3hCTTdM.png
 .. |arco| image:: https://i.imgur.com/y2Za82J.png
 .. |artix| image:: https://i.imgur.com/r8O0iC6.png
+.. |bedrock| image:: https://i.imgur.com/NfUmzJx.png
 .. |centos| image:: https://i.imgur.com/9BX4DFH.png
 .. |debian| image:: https://i.imgur.com/JiLvHxG.png
 .. |elementary| image:: https://i.imgur.com/7eIFHiq.png
 .. |endeavour| image:: https://i.imgur.com/etN6N7l.png
 .. |fedora| image:: https://i.imgur.com/rmkEjov.png
 .. |garuda| image:: https://i.imgur.com/2K9EYRf.png
+.. |gentoo| image:: https://i.imgur.com/bfgkgCX.png
 .. |haiku| image:: https://i.imgur.com/p7lvAaz.png
 .. |kubuntu| image:: https://i.imgur.com/tQsP6tc.png
 .. |mint| image:: https://i.imgur.com/1AM5qX1.png
