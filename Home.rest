@@ -98,6 +98,10 @@ Logos
 
 |suse|
 
+- Parabola Linux-libre
+
+|parabola|
+
 - postmarketOS
 
 |pmos|
@@ -157,6 +161,7 @@ Logos
 .. |mx| image:: https://i.imgur.com/vfzvCaO.png
 .. |nixos| image:: https://i.imgur.com/rPZWwdU.png
 .. |suse| image:: https://i.imgur.com/NRjZuou.png
+.. |parabola| image:: https://i.imgur.com/0Q3LOfJ.png
 .. |pmos| image:: https://i.imgur.com/VZXqivi.png
 .. |qubes| image:: https://i.imgur.com/fC8MsNL.png
 .. |raspbian| image:: https://i.imgur.com/tte1QXG.png
